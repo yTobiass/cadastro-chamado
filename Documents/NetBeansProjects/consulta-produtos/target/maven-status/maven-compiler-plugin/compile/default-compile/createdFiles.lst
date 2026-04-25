@@ -1,0 +1,4 @@
+br\edu\loja\dao\ProdutoDAO$ProdutoRowMapper.class
+br\edu\loja\dao\ProdutoDAO.class
+br\edu\loja\controller\ProdutoController.class
+br\edu\loja\model\Produto.class
